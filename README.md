@@ -1,8 +1,10 @@
-# Data-Sufficient Off-Policy Reinforcement Learning for Uniform Feedback Synchronization of Complex Networks Under DoS Attacks
+# Rank-Guarded Off-Policy Reinforcement Learning for Uniform Feedback Synchronization of Complex Networks Under DoS Attacks
 
 **English** | [中文](#中文版)
 
 Reproducible Python benchmark suite for the *Science China Information Sciences (SCIS)* Letter manuscript (`SCIS-2026-2037`) by Xianya Wuliu, Taotao Hu, Qiankun Song, and Miaomiao Shi.
+
+> **Note on Repository Naming**: This repository retains its original URL slug (`Data-Sufficient-Off-Policy-RL`) for permanent link stability and hosts the official code for the revised manuscript titled *Rank-Guarded Off-Policy Reinforcement Learning for Uniform Feedback Synchronization of Complex Networks Under DoS Attacks*.
 
 ## Overview
 
@@ -16,13 +18,13 @@ This repository provides the complete simulation, learning, certification, and f
 
 | File / Folder | Description | Paper Correspondence |
 |---|---|---|
-| `make_topology.py` | 12- and 20-agent topologies and 4 switching DoS realizations | Appendix C.2, Fig. 1(a), Fig. G1 |
+| `make_topology.py` | 12- and 20-agent topologies and 4 switching DoS realizations | Appendix C.2, Figure 1(a), Figure G1 |
 | `collect_data.py` | 4D double-integrator agent model, DoS scheduler, normal-window isolation | Appendix C.1, Appendix E.1, Appendix G.1 |
 | `learn_common_gain.py` | Duplication matrix `D_n`, `svec` Bellman regression, rank guard, SPD screening | Appendix E.2–E.3, Algorithm E1 |
 | `run_closed_loop.py` | Decentralized execution, Theorem 1 certificate verification, LQR & Switched LMI baselines | Appendix D, Appendix F, Appendix G.1–G.2 |
 | `test_stage0.py` | Unit tests verifying algebraic identities, Riccati residuals, and `N=6` closed-loop convergence | Quick verification |
 | `run_all_experiments.py` | Full 20-seed benchmarks (`N=12, 20`), blackout ablation, 240-run duty-cycle sweep, 23-run sensitivity | Appendix G.1–G.3, Tables G1–G2 |
-| `generate_figures.py` | Generates 600 dpi vector PDF figures (`fig1.pdf`, `fig_F1.pdf`–`fig_F4.pdf`) | Letter Fig. 1, Supplement Figs. G1–G4 |
+| `generate_figures.py` | Generates 600 dpi vector PDF figures (`fig1.pdf`, `fig_F1.pdf`–`fig_F4.pdf`) | Letter Figure 1, Supplement Figures G1–G4 |
 | `results/` | Precomputed benchmark outputs (`summary.json`, `plot_data.npz`) | Tables G1–G2 |
 | `figures/` | Generated publication vector figures (`fig1.pdf`, `fig_F1.pdf`–`fig_F4.pdf`) | Letter & Supplement |
 
@@ -52,9 +54,11 @@ Released under the [MIT License](LICENSE).
 
 ## 中文版
 
-**中文** | [English](#data-sufficient-off-policy-reinforcement-learning-for-uniform-feedback-synchronization-of-complex-networks-under-dos-attacks)
+**中文** | [English](#rank-guarded-off-policy-reinforcement-learning-for-uniform-feedback-synchronization-of-complex-networks-under-dos-attacks)
 
 面向 *Science China Information Sciences (SCIS)* Letter 论文（编号 `SCIS-2026-2037`，作者：Xianya Wuliu、Taotao Hu、Qiankun Song、Miaomiao Shi）的可复现 Python 基准测试套件。
+
+> **仓库命名说明**：为保持引用链接稳定，本仓库保留最初创建的路径名称 `Data-Sufficient-Off-Policy-RL`，对应修订后论文题目 *Rank-Guarded Off-Policy Reinforcement Learning for Uniform Feedback Synchronization of Complex Networks Under DoS Attacks*。
 
 ## 概述
 
